@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Tuan
+# Hi 👋 I'm Tuan
  
 💻 Software Engineer  
 🌱 Currently learning and building web applications with modern technologies
